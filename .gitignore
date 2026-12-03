@@ -5,6 +5,7 @@
 .DS_Store
 auth.json
 .netrc
+.env
 
 # Allow specific configuration files
 !chrome/
